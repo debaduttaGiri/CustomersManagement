@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Home - Customer Management System";
+}
+
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 text-primary fw-bold">Welcome to Customer Management System</h1>
+        <p class="lead text-secondary">Manage your customers efficiently and effortlessly</p>
+        <a asp-controller="Home" asp-action="Customers_Select" class="btn btn-lg btn-outline-primary mt-3">
+            Go to Customer List
+        </a>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-person-lines-fill fs-1 text-primary"></i>
+                    <h4 class="card-title mt-3">Add Customers</h4>
+                    <p class="card-text text-muted">Create new customer profiles with detailed information.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-pencil-square fs-1 text-success"></i>
+                    <h4 class="card-title mt-3">Edit Information</h4>
+                    <p class="card-text text-muted">Easily update customer data anytime you need.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 h-100">
+                <div class="card-body">
+                    <i class="bi bi-graph-up-arrow fs-1 text-danger"></i>
+                    <h4 class="card-title mt-3">Analyze Records</h4>
+                    <p class="card-text text-muted">View customer details, statuses, and trends over time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
